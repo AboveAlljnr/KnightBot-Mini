@@ -4,7 +4,7 @@
 
 module.exports = {
     // Bot Owner Configuration
-    ownerNumber: ['233530345009','233530345009'], // Add your number without + or spaces (e.g., 919876543210)
+    ownerNumber: ['',''], // Add your number without + or spaces (e.g., 919876543210)
     ownerName: ['Knight Bot Mini', 'Professor'], // Owner names corresponding to ownerNumber array
     
     // Bot Configuration
@@ -74,7 +74,7 @@ module.exports = {
     },
     
     // Timezone
-    timezone: 'Ghana/Accra',
+    timezone: '',
     
     // Limits
     maxWarnings: 3,
